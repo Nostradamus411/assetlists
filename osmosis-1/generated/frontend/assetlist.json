@@ -1672,7 +1672,7 @@
           "name": "Osmosis IBC Transfer",
           "type": "ibc",
           "counterparty": {
-            "chainName": "irisnet",
+            "chainName": "irisnet1",
             "chainId": "irishub-1",
             "sourceDenom": "uiris",
             "port": "transfer",
@@ -1687,10 +1687,22 @@
       ],
       "counterparty": [
         {
-          "chainName": "irisnet",
+          "chainName": "irisnet1",
           "sourceDenom": "uiris",
           "chainType": "cosmos",
           "chainId": "irishub-1",
+          "symbol": "IRIS",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+          }
+        },
+        {
+          "chainName": "irisnet",
+          "sourceDenom": "uiris",
+          "chainType": "cosmos",
+          "chainId": "irishub-2",
           "symbol": "IRIS",
           "decimals": 6,
           "logoURIs": {
@@ -22629,7 +22641,6 @@
       "logoURIs": {
         "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/andromeda/images/andromeda-logo.png"
       },
-      "coingeckoId": "andromeda-2",
       "categories": [],
       "transferMethods": [
         {
@@ -29759,7 +29770,6 @@
       "logoURIs": {
         "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/optio/images/opt.png"
       },
-      "coingeckoId": "optio",
       "categories": [],
       "transferMethods": [
         {
@@ -30735,6 +30745,55 @@
       "preview": false
     },
     {
+      "chainName": "beezee",
+      "sourceDenom": "factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc",
+      "coinMinimalDenom": "ibc/6897003B2C1F2E95493566EDE0FD7515759B534DC8C7E745BFB5BEDC63CF4C04",
+      "symbol": "FMC",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/beezee/images/fmc.png"
+      },
+      "categories": [],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "beezee",
+            "chainId": "beezee-1",
+            "sourceDenom": "factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc",
+            "port": "transfer",
+            "channelId": "channel-0"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-340",
+            "path": "transfer/channel-340/factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "beezee",
+          "sourceDenom": "factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc",
+          "chainType": "cosmos",
+          "chainId": "beezee-1",
+          "symbol": "FMC",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/beezee/images/fmc.png"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/6897003B2C1F2E95493566EDE0FD7515759B534DC8C7E745BFB5BEDC63CF4C04",
+      "name": "FARM Coin",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
       "chainName": "bitsong",
       "sourceDenom": "ft25B30C386CDDEBD1413D5AE1180956AE9EB3B9F7",
       "coinMinimalDenom": "ibc/423967B46B1A51D78619085105B04FCFA14F7CBC0BE7539A316B2DCDFC7D8C07",
@@ -31676,7 +31735,8 @@
       "symbol": "BUSD.carbon",
       "decimals": 18,
       "logoURIs": {
-        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/busd.png"
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/busd.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/busd.svg"
       },
       "categories": [],
       "transferMethods": [
@@ -31706,7 +31766,8 @@
           "symbol": "BUSD",
           "decimals": 18,
           "logoURIs": {
-            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/busd.png"
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/busd.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/busd.svg"
           }
         }
       ],
@@ -31976,7 +32037,8 @@
       "symbol": "USDC.bsc.carbon",
       "decimals": 18,
       "logoURIs": {
-        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/usdc.svg"
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/usdc.svg",
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/usdc.png"
       },
       "categories": [],
       "transferMethods": [
@@ -32006,6 +32068,7 @@
           "symbol": "USDC",
           "decimals": 18,
           "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/usdc.png",
             "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/ethereum/images/usdc.svg"
           }
         }
@@ -32961,6 +33024,110 @@
       ],
       "variantGroupKey": "ibc/C4ADBE450CB4BEA472996ACAD5F5D40A8F30988C12076C119ED36E09B67EA43A",
       "name": "Mr. Cinnamon",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
+      "chainName": "cosmoshub",
+      "sourceDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
+      "coinMinimalDenom": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+      "symbol": "hATOM",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.svg"
+      },
+      "categories": [
+        "liquid_staking"
+      ],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "cosmoshub",
+            "chainId": "cosmoshub-4",
+            "sourceDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
+            "port": "transfer",
+            "channelId": "channel-141"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-0",
+            "path": "transfer/channel-0/factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "cosmoshub",
+          "sourceDenom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
+          "chainType": "cosmos",
+          "chainId": "cosmoshub-4",
+          "symbol": "hATOM",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.svg"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+      "name": "Hydro Staked ATOM",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
+      "chainName": "cosmoshub",
+      "sourceDenom": "factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom",
+      "coinMinimalDenom": "ibc/33071667AC94F8D4B089574FBA38FFE2A4250384201615BFCDDE353E9CC2D20B",
+      "symbol": "liATOM",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/liatom.png"
+      },
+      "categories": [
+        "liquid_staking"
+      ],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "cosmoshub",
+            "chainId": "cosmoshub-4",
+            "sourceDenom": "factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom",
+            "port": "transfer",
+            "channelId": "channel-141"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-0",
+            "path": "transfer/channel-0/factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "cosmoshub",
+          "sourceDenom": "factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom",
+          "chainType": "cosmos",
+          "chainId": "cosmoshub-4",
+          "symbol": "liATOM",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/liatom.png"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/33071667AC94F8D4B089574FBA38FFE2A4250384201615BFCDDE353E9CC2D20B",
+      "name": "Liquid Staked ATOM",
       "isAlloyed": false,
       "verified": false,
       "unstable": false,
@@ -35420,6 +35587,58 @@
       "preview": false
     },
     {
+      "chainName": "irisnet",
+      "sourceDenom": "uiris",
+      "coinMinimalDenom": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
+      "symbol": "IRIS.irisnet",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+      },
+      "coingeckoId": "iris-network",
+      "categories": [],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "irisnet",
+            "chainId": "irishub-2",
+            "sourceDenom": "uiris",
+            "port": "transfer",
+            "channelId": "channel-0"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-111109",
+            "path": "transfer/channel-111109/uiris"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "irisnet",
+          "sourceDenom": "uiris",
+          "chainType": "cosmos",
+          "chainId": "irishub-2",
+          "symbol": "IRIS",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
+      "name": "IRISnet",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
       "chainName": "juno",
       "sourceDenom": "factory/juno1qly4zcmzr2gyxtze5yt9chv2srczwwunppxjfh/NEXX",
       "coinMinimalDenom": "ibc/2AE297399A20F5CCC7F943901CB050AE40EC4E8804D73050ADC5BB2B8128DD4C",
@@ -35850,6 +36069,55 @@
       ],
       "variantGroupKey": "ibc/60E8734240210E52792615AD5002457D11FD7FB85FE6FE11DC92268BB5AB63F4",
       "name": "asUSDC",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
+      "chainName": "kripton",
+      "sourceDenom": "ukpt",
+      "coinMinimalDenom": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+      "symbol": "KPT",
+      "decimals": 8,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png"
+      },
+      "categories": [],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "kripton",
+            "chainId": "kripton-1",
+            "sourceDenom": "ukpt",
+            "port": "transfer",
+            "channelId": "channel-0"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-111106",
+            "path": "transfer/channel-111106/ukpt"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "kripton",
+          "sourceDenom": "ukpt",
+          "chainType": "cosmos",
+          "chainId": "kripton-1",
+          "symbol": "KPT",
+          "decimals": 8,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+      "name": "KRIPTON",
       "isAlloyed": false,
       "verified": false,
       "unstable": false,
@@ -41813,7 +42081,6 @@
       "logoURIs": {
         "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/paxi/images/paxi.png"
       },
-      "coingeckoId": "paxi-network",
       "categories": [],
       "transferMethods": [
         {
@@ -50295,6 +50562,55 @@
       "preview": false
     },
     {
+      "chainName": "tatcoin",
+      "sourceDenom": "utat",
+      "coinMinimalDenom": "ibc/0E1F0FFD55805843C7467B50EC390822F815484E0F3F06D6D92750DDF6DF5074",
+      "symbol": "TAT",
+      "decimals": 6,
+      "logoURIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png"
+      },
+      "categories": [],
+      "transferMethods": [
+        {
+          "name": "Osmosis IBC Transfer",
+          "type": "ibc",
+          "counterparty": {
+            "chainName": "tatcoin",
+            "chainId": "tat-1",
+            "sourceDenom": "utat",
+            "port": "transfer",
+            "channelId": "channel-1"
+          },
+          "chain": {
+            "port": "transfer",
+            "channelId": "channel-111108",
+            "path": "transfer/channel-111108/utat"
+          }
+        }
+      ],
+      "counterparty": [
+        {
+          "chainName": "tatcoin",
+          "sourceDenom": "utat",
+          "chainType": "cosmos",
+          "chainId": "tat-1",
+          "symbol": "TAT",
+          "decimals": 6,
+          "logoURIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png"
+          }
+        }
+      ],
+      "variantGroupKey": "ibc/0E1F0FFD55805843C7467B50EC390822F815484E0F3F06D6D92750DDF6DF5074",
+      "name": "TatCoin",
+      "isAlloyed": false,
+      "verified": false,
+      "unstable": false,
+      "disabled": false,
+      "preview": false
+    },
+    {
       "chainName": "terra",
       "sourceDenom": "uaud",
       "coinMinimalDenom": "ibc/AF5CF6B225B1C03E7F9C2A1AE80CB3BED4E2E7D7F79D5B85679EC2E6925C7289",
@@ -51942,7 +52258,7 @@
     {
       "chainName": "xpex",
       "sourceDenom": "uxpx",
-      "coinMinimalDenom": "ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F",
+      "coinMinimalDenom": "ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688",
       "symbol": "XPX",
       "decimals": 6,
       "logoURIs": {
@@ -51958,12 +52274,12 @@
             "chainId": "xpex-2",
             "sourceDenom": "uxpx",
             "port": "transfer",
-            "channelId": "channel-1"
+            "channelId": "channel-2"
           },
           "chain": {
             "port": "transfer",
-            "channelId": "channel-111103",
-            "path": "transfer/channel-111103/uxpx"
+            "channelId": "channel-111110",
+            "path": "transfer/channel-111110/uxpx"
           }
         }
       ],
@@ -51980,7 +52296,7 @@
           }
         }
       ],
-      "variantGroupKey": "ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F",
+      "variantGroupKey": "ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688",
       "name": "XPEX",
       "isAlloyed": false,
       "verified": false,
