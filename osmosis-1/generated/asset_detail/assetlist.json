@@ -3003,8 +3003,7 @@
       "base": "ibc/631DB9935E8523BDCF76B55129F5238A14C809CCB3B43AECC157DC19702F3F9E",
       "name": "Andromeda",
       "symbol": "ANDR",
-      "description": "The native staking and governance token of Andromeda",
-      "coingeckoID": "andromeda-2"
+      "description": "The native staking and governance token of Andromeda"
     },
     {
       "base": "factory/osmo10c4y9csfs8q7mtvfg4p9gd8d0acx0hpc2mte9xqzthd7rd3348tsfhaesm/sICP-icrc-ckBTC",
@@ -4130,7 +4129,6 @@
       "name": "Optio",
       "symbol": "OPT",
       "description": "The native token of Optio\n\nOptio empowers people worldwide with decentralized tools for data ownership, fair rewards, and freedom of digital expression.",
-      "coingeckoID": "optio",
       "websiteURL": "https://www.optio.community/"
     },
     {
@@ -4267,6 +4265,13 @@
       "description": "$CryptoTrtl is fun, join us on Telegram.",
       "twitterURL": "https://x.com/CryproTrtl",
       "telegramURL": "https://T.me/CryptoTrtlCoin"
+    },
+    {
+      "base": "ibc/6897003B2C1F2E95493566EDE0FD7515759B534DC8C7E745BFB5BEDC63CF4C04",
+      "name": "FARM Coin",
+      "symbol": "FMC",
+      "description": "FARM Coin - premium currency of the FarmGameBE game",
+      "websiteURL": "https://farmgamebe.online"
     },
     {
       "base": "ibc/423967B46B1A51D78619085105B04FCFA14F7CBC0BE7539A316B2DCDFC7D8C07",
@@ -4562,6 +4567,21 @@
       "name": "Mr. Cinnamon",
       "symbol": "CINN",
       "description": "International man of mystery and President of the Interchain Cinnamina Foundation. Everyone loves Cinnabuns!"
+    },
+    {
+      "base": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+      "name": "Hydro Staked ATOM",
+      "symbol": "hATOM",
+      "description": "Hydro's liquid staked ATOM.\n\nhATOM is a liquid staking token for ATOM on the Cosmos Hub, built by Hydro.",
+      "websiteURL": "https://hydro.markets/hatom",
+      "twitterURL": "https://x.com/hydromarkets"
+    },
+    {
+      "base": "ibc/33071667AC94F8D4B089574FBA38FFE2A4250384201615BFCDDE353E9CC2D20B",
+      "name": "Liquid Staked ATOM",
+      "symbol": "liATOM",
+      "description": "liATOM is a liquid staking token for ATOM on Cosmos Hub, issued by the liatom-hub CosmWasm contract through TokenFactory. Its value rises against ATOM as staking rewards accrue.",
+      "websiteURL": "https://redlion.dev"
     },
     {
       "base": "ibc/61365041DAC5A57B92D60A3EBEB5143E209F86CECDBDD7326A6E7F8351352119",
@@ -4908,6 +4928,13 @@
       "description": "The answer was always 42. 42,000. Never more."
     },
     {
+      "base": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
+      "name": "IRISnet",
+      "symbol": "IRIS.irisnet",
+      "description": "The IRIS token is the native governance token for the IrisNet chain.",
+      "coingeckoID": "iris-network"
+    },
+    {
       "base": "ibc/2AE297399A20F5CCC7F943901CB050AE40EC4E8804D73050ADC5BB2B8128DD4C",
       "name": "NEXX GEN AI",
       "symbol": "NEXX",
@@ -4962,6 +4989,15 @@
       "name": "asUSDC",
       "symbol": "ASUSDC",
       "description": "arbitrage receipt token of cUSDC"
+    },
+    {
+      "base": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+      "name": "KRIPTON",
+      "symbol": "KPT",
+      "description": "Native coin of the KRIPTON blockchain. Fixed total supply of 10,000,000 KPT, no inflation.\n\nKRIPTON (KPT) is an independent Cosmos SDK Layer 1 blockchain (chain-id kripton-1) built with CometBFT. KPT has a fixed total supply of 10,000,000, all created at genesis; there is no inflation and no further minting. Validators and delegators are rewarded from transaction fees only, and 2% of fees go to the community pool. KPT is the fee and staking token of the chain. It can be transferred to Osmosis over IBC and traded there. Blocks and transactions can be checked with the public block explorer at https://kripton.live/explorer/.",
+      "websiteURL": "https://kripton.live",
+      "twitterURL": "https://x.com/KriptonChain",
+      "githubURL": "https://github.com/Spielergamer-YT/kripton"
     },
     {
       "base": "ibc/AADDBDAF45AA220B627662682B48E14F1F830BD46D5A4C4FFEFCCEB9D6050854",
@@ -5727,7 +5763,6 @@
       "name": "Paxi",
       "symbol": "PAXI",
       "description": "Paxi Network is a Layer 1, general-purpose decentralized blockchain designed for everyone.Built for speed, security, and scalability, it empowers individuals and communities to participate freely — anyone can become a validator and help secure the network.With native support for DeFi, DAOs, cross-chain interoperability, and dApps, Paxi makes blockchain simple, inclusive, and truly decentralized.Ultimately, Paxi aims to become a universal blockchain — hosting a vast ecosystem of dApps that seamlessly integrate into everyday life.",
-      "coingeckoID": "paxi-network",
       "websiteURL": "https://paxinet.io",
       "twitterURL": "https://x.com/paxiweb3",
       "telegramURL": "https://t.me/paxi_network",
@@ -7177,6 +7212,13 @@
       "websiteURL": "https://trusttails.io"
     },
     {
+      "base": "ibc/0E1F0FFD55805843C7467B50EC390822F815484E0F3F06D6D92750DDF6DF5074",
+      "name": "TatCoin",
+      "symbol": "TAT",
+      "description": "The native staking and transaction fee token of the TatCoin blockchain.",
+      "websiteURL": "https://tat-coin.duckdns.org"
+    },
+    {
       "base": "ibc/AF5CF6B225B1C03E7F9C2A1AE80CB3BED4E2E7D7F79D5B85679EC2E6925C7289",
       "name": "TerraClassicAUD",
       "symbol": "AUTC",
@@ -7377,7 +7419,7 @@
       "websiteURL": "https://aoe2war.com"
     },
     {
-      "base": "ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F",
+      "base": "ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688",
       "name": "XPEX",
       "symbol": "XPX",
       "description": "XPX, the native staking and fee token of XPEX Chain.",
