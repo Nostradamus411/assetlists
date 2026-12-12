@@ -1393,7 +1393,7 @@
       "coingecko_id": "sentinel"
     },
     {
-      "description": "The IRIS token is the native governance token for the IrisNet chain.",
+      "description": "Deprecated: IRIS voucher from the halted irishub-1 chain (transfer/channel-6/uiris), no longer redeemable. This denom also carries about 455 billion IRIS from the exploit; use the irishub-2 compensation voucher instead.",
       "denom_units": [
         {
           "denom": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
@@ -1403,20 +1403,20 @@
           ]
         },
         {
-          "denom": "iris",
+          "denom": "oldiris",
           "exponent": 6
         }
       ],
       "type_asset": "ics20",
       "base": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
       "name": "IRISnet",
-      "display": "iris",
+      "display": "oldiris",
       "symbol": "IRIS",
       "traces": [
         {
           "type": "ibc",
           "counterparty": {
-            "chain_name": "irisnet",
+            "chain_name": "irisnet1",
             "base_denom": "uiris",
             "channel_id": "channel-3"
           },
@@ -1433,7 +1433,7 @@
       "images": [
         {
           "image_sync": {
-            "chain_name": "irisnet",
+            "chain_name": "irisnet1",
             "base_denom": "uiris"
           },
           "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
@@ -20461,8 +20461,7 @@
           },
           "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/andromeda/images/andromeda-logo.png"
         }
-      ],
-      "coingecko_id": "andromeda-2"
+      ]
     },
     {
       "description": "Chain-key Bitcoin bridged via Omnity Network.",
@@ -27225,8 +27224,7 @@
             "path": "transfer/channel-108371/uOPT"
           }
         }
-      ],
-      "coingecko_id": "optio"
+      ]
     },
     {
       "description": "SLAYER OF ZEROS ",
@@ -27919,6 +27917,40 @@
           "chain": {
             "channel_id": "channel-340",
             "path": "transfer/channel-340/factory/bze1972aqfzdg29ugjln74edx0xvcg4ehvysjptk77/CTL"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
+          "denom": "ibc/6897003B2C1F2E95493566EDE0FD7515759B534DC8C7E745BFB5BEDC63CF4C04",
+          "exponent": 0,
+          "aliases": [
+            "factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc"
+          ]
+        },
+        {
+          "denom": "fmc",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/6897003B2C1F2E95493566EDE0FD7515759B534DC8C7E745BFB5BEDC63CF4C04",
+      "name": "FARM Coin",
+      "display": "fmc",
+      "symbol": "FMC",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "beezee",
+            "base_denom": "factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc",
+            "channel_id": "channel-0"
+          },
+          "chain": {
+            "channel_id": "channel-340",
+            "path": "transfer/channel-340/factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc"
           }
         }
       ]
@@ -29530,6 +29562,109 @@
           "chain": {
             "channel_id": "channel-0",
             "path": "transfer/channel-0/factory/cosmos1czdq25vuxw64gcj3lwvl3z93l76d92y7nys9u2/cinn"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
+          "denom": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+          "exponent": 0,
+          "aliases": [
+            "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
+          ]
+        },
+        {
+          "denom": "hatom",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+      "name": "Hydro Staked ATOM",
+      "display": "hatom",
+      "symbol": "hATOM",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "cosmoshub",
+            "base_denom": "factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom",
+            "channel_id": "channel-141"
+          },
+          "chain": {
+            "channel_id": "channel-0",
+            "path": "transfer/channel-0/factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom"
+          }
+        }
+      ],
+      "coingecko_id": "hydro-staked-atom"
+    },
+    {
+      "denom_units": [
+        {
+          "denom": "ibc/33071667AC94F8D4B089574FBA38FFE2A4250384201615BFCDDE353E9CC2D20B",
+          "exponent": 0,
+          "aliases": [
+            "factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom"
+          ]
+        },
+        {
+          "denom": "liatom",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/33071667AC94F8D4B089574FBA38FFE2A4250384201615BFCDDE353E9CC2D20B",
+      "name": "Liquid Staked ATOM",
+      "display": "liatom",
+      "symbol": "liATOM",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "cosmoshub",
+            "base_denom": "factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom",
+            "channel_id": "channel-141"
+          },
+          "chain": {
+            "channel_id": "channel-0",
+            "path": "transfer/channel-0/factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
+          "denom": "ibc/F71DA4D3E4CC0DD889155071E19ABE1036FB5E300C8E9CEF42C06BA70C72964B",
+          "exponent": 0,
+          "aliases": [
+            "factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom"
+          ]
+        },
+        {
+          "denom": "vATOM",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/F71DA4D3E4CC0DD889155071E19ABE1036FB5E300C8E9CEF42C06BA70C72964B",
+      "name": "Liquid Staked ATOM",
+      "display": "vATOM",
+      "symbol": "vATOM",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "cosmoshub",
+            "base_denom": "factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom",
+            "channel_id": "channel-141"
+          },
+          "chain": {
+            "channel_id": "channel-0",
+            "path": "transfer/channel-0/factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom"
           }
         }
       ]
@@ -31456,6 +31591,56 @@
       ]
     },
     {
+      "description": "The IRIS compensation voucher issued on irishub-2 (1:1 for pre-attack Osmosis holdings at height 71034265).",
+      "denom_units": [
+        {
+          "denom": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
+          "exponent": 0,
+          "aliases": [
+            "uiris"
+          ]
+        },
+        {
+          "denom": "iris",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
+      "name": "IRISnet",
+      "display": "iris",
+      "symbol": "IRIS",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "irisnet",
+            "base_denom": "uiris",
+            "channel_id": "channel-0"
+          },
+          "chain": {
+            "channel_id": "channel-111109",
+            "path": "transfer/channel-111109/uiris"
+          }
+        }
+      ],
+      "logo_URIs": {
+        "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+        "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+      },
+      "images": [
+        {
+          "image_sync": {
+            "chain_name": "irisnet",
+            "base_denom": "uiris"
+          },
+          "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+          "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+        }
+      ],
+      "coingecko_id": "iris-network"
+    },
+    {
       "denom_units": [
         {
           "denom": "ibc/2AE297399A20F5CCC7F943901CB050AE40EC4E8804D73050ADC5BB2B8128DD4C",
@@ -31757,6 +31942,40 @@
           "chain": {
             "channel_id": "channel-97998",
             "path": "transfer/channel-97998/uasusdc"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
+          "denom": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+          "exponent": 0,
+          "aliases": [
+            "ukpt"
+          ]
+        },
+        {
+          "denom": "kpt",
+          "exponent": 8
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39",
+      "name": "KRIPTON",
+      "display": "kpt",
+      "symbol": "KPT",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "kripton",
+            "base_denom": "ukpt",
+            "channel_id": "channel-0"
+          },
+          "chain": {
+            "channel_id": "channel-111106",
+            "path": "transfer/channel-111106/ukpt"
           }
         }
       ]
@@ -36005,8 +36224,7 @@
             "path": "transfer/channel-107354/upaxi"
           }
         }
-      ],
-      "coingecko_id": "paxi-network"
+      ]
     },
     {
       "denom_units": [
@@ -44149,6 +44367,41 @@
     {
       "denom_units": [
         {
+          "denom": "ibc/0E1F0FFD55805843C7467B50EC390822F815484E0F3F06D6D92750DDF6DF5074",
+          "exponent": 0,
+          "aliases": [
+            "microtat",
+            "utat"
+          ]
+        },
+        {
+          "denom": "TAT",
+          "exponent": 6
+        }
+      ],
+      "type_asset": "ics20",
+      "base": "ibc/0E1F0FFD55805843C7467B50EC390822F815484E0F3F06D6D92750DDF6DF5074",
+      "name": "TatCoin",
+      "display": "TAT",
+      "symbol": "TAT",
+      "traces": [
+        {
+          "type": "ibc",
+          "counterparty": {
+            "chain_name": "tatcoin",
+            "base_denom": "utat",
+            "channel_id": "channel-1"
+          },
+          "chain": {
+            "channel_id": "channel-111108",
+            "path": "transfer/channel-111108/utat"
+          }
+        }
+      ]
+    },
+    {
+      "denom_units": [
+        {
           "denom": "ibc/AF5CF6B225B1C03E7F9C2A1AE80CB3BED4E2E7D7F79D5B85679EC2E6925C7289",
           "exponent": 0,
           "aliases": [
@@ -45511,7 +45764,7 @@
     {
       "denom_units": [
         {
-          "denom": "ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F",
+          "denom": "ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688",
           "exponent": 0,
           "aliases": [
             "uxpx"
@@ -45523,7 +45776,7 @@
         }
       ],
       "type_asset": "ics20",
-      "base": "ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F",
+      "base": "ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688",
       "name": "XPEX",
       "display": "xpx",
       "symbol": "XPX",
@@ -45533,11 +45786,11 @@
           "counterparty": {
             "chain_name": "xpex",
             "base_denom": "uxpx",
-            "channel_id": "channel-1"
+            "channel_id": "channel-2"
           },
           "chain": {
-            "channel_id": "channel-111103",
-            "path": "transfer/channel-111103/uxpx"
+            "channel_id": "channel-111110",
+            "path": "transfer/channel-111110/uxpx"
           }
         }
       ]
@@ -45927,7 +46180,6 @@
       "name": "GRDX",
       "display": "GRDX",
       "symbol": "GRDX",
-      "coingecko_id": "garudax",
       "socials": {
         "website": "https://garuda-defi.org/",
         "x": "https://x.com/garuda_defi"
