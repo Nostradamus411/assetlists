@@ -19,10 +19,10 @@
     "zh-tw": "Xion 網路的原生質押代幣。\n\nXION 是第一個無需錢包的 L1 區塊鏈，它透過鏈抽象技術專為消費者採用而設計。"
   },
   "base": "ibc/C34D578ABDA051E1CB3AC2C24834E7E43E0F7FA37DB8EE114FB5F263AF545622",
-  "name": "Xion Testnet",
-  "symbol": "XION.xiontestnet2",
+  "name": "Verona Testnet",
+  "symbol": "VERONA",
   "coingeckoID": "xion-2",
-  "websiteURL": "https://xion.burnt.com",
+  "websiteURL": "https://verona.dev",
   "twitterURL": "https://x.com/burnt_xion",
   "telegramURL": "https://t.me/xion_announcements",
   "discordURL": "https://discord.com/invite/burnt",
