@@ -1,0 +1,8 @@
+{
+  "base": "ibc/33D4B53FA90D0CCC2E13EBB44BBAF0F174797713F47258BC1315936C4AA49591",
+  "name": "Hydro Staked ATOM",
+  "symbol": "hATOM",
+  "coingeckoID": "hydro-staked-atom",
+  "websiteURL": "https://hydro.markets/hatom",
+  "twitterURL": "https://x.com/hydromarkets"
+}
