@@ -1769,10 +1769,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc-osmosis.keplr.app"
+            "address": "https://rpc.osmosis.zone/"
           },
           {
-            "address": "https://rpc.osmosis.zone/"
+            "address": "https://rpc-osmosis.keplr.app"
           },
           {
             "address": "https://rpc.lavenderfive.com:443/osmosis"
@@ -1824,14 +1824,17 @@
           },
           {
             "address": "https://osmosis-mainnet-rpc.crouton.digital"
+          },
+          {
+            "address": "https://osmosis.rpc.m.anode.team"
           }
         ],
         "rest": [
           {
-            "address": "https://lcd-osmosis.keplr.app"
+            "address": "https://lcd.osmosis.zone/"
           },
           {
-            "address": "https://lcd.osmosis.zone/"
+            "address": "https://lcd-osmosis.keplr.app"
           },
           {
             "address": "https://rest.osmosis.goldenratiostaking.net"
@@ -1880,6 +1883,9 @@
           },
           {
             "address": "https://osmosis-mainnet-api.crouton.digital"
+          },
+          {
+            "address": "https://osmosis.api.m.anode.team"
           }
         ]
       },
@@ -4135,10 +4141,10 @@
         ],
         "rest": [
           {
-            "address": "https://lcd-secret.keplr.app"
+            "address": "https://rest.lavenderfive.com:443/secretnetwork"
           },
           {
-            "address": "https://rest.lavenderfive.com:443/secretnetwork"
+            "address": "https://lcd-secret.keplr.app"
           },
           {
             "address": "http://secretnetwork-mainnet-lcd.autostake.com:1317"
@@ -4501,10 +4507,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc-sentinel.keplr.app"
+            "address": "https://rpc.sentineldao.com"
           },
           {
-            "address": "https://rpc.sentineldao.com"
+            "address": "https://rpc-sentinel.keplr.app"
           },
           {
             "address": "https://rpc.saudi.dvpn-x.com"
@@ -4563,10 +4569,10 @@
         ],
         "rest": [
           {
-            "address": "https://lcd-sentinel.keplr.app"
+            "address": "https://api.sentineldao.com"
           },
           {
-            "address": "https://api.sentineldao.com"
+            "address": "https://lcd-sentinel.keplr.app"
           },
           {
             "address": "https://api.saudi.dvpn-x.com"
@@ -4720,10 +4726,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.core.persistence.one"
+            "address": "https://rpc-persistence.keplr.app"
           },
           {
-            "address": "https://rpc-persistence.keplr.app"
+            "address": "https://rpc.core.persistence.one"
           },
           {
             "address": "https://persistence.rpc.m.stavr.tech"
@@ -4775,14 +4781,17 @@
           },
           {
             "address": "https://persistence-rpc.polkachu.com:443"
+          },
+          {
+            "address": "https://persistence.rpc.m.anode.team"
           }
         ],
         "rest": [
           {
-            "address": "https://rest.core.persistence.one"
+            "address": "https://lcd-persistence.keplr.app"
           },
           {
-            "address": "https://lcd-persistence.keplr.app"
+            "address": "https://rest.core.persistence.one"
           },
           {
             "address": "https://persistence.api.m.stavr.tech"
@@ -4834,6 +4843,9 @@
           },
           {
             "address": "https://persistence.api.pocket.network"
+          },
+          {
+            "address": "https://persistence.api.m.anode.team"
           }
         ]
       },
@@ -4900,10 +4912,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc-iris.keplr.app"
+            "address": "https://rpc.irishub-2.irisnet.org"
           },
           {
-            "address": "https://rpc.irishub-2.irisnet.org"
+            "address": "https://rpc-iris.keplr.app"
           },
           {
             "address": "https://mainnet-iris-rpc.konsortech.xyz"
@@ -4911,10 +4923,10 @@
         ],
         "rest": [
           {
-            "address": "https://lcd-iris.keplr.app"
+            "address": "https://api.irishub-2.irisnet.org"
           },
           {
-            "address": "https://api.irishub-2.irisnet.org"
+            "address": "https://lcd-iris.keplr.app"
           },
           {
             "address": "https://mainnet-iris-api.konsortech.xyz"
@@ -6079,9 +6091,6 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://ixo.ibs.team/rpc"
-          },
-          {
             "address": "https://ixo-rpc.ibs.team"
           },
           {
@@ -6097,10 +6106,16 @@
             "address": "https://rpc.lavenderfive.com:443/impacthub"
           },
           {
+            "address": "https://ixo.ibs.team/rpc"
+          },
+          {
             "address": "https://ixo-rpc.bluestake.net:443"
           },
           {
             "address": "https://impacthub_mainnet_rpc.chain.whenmoonwhenlambo.money"
+          },
+          {
+            "address": "https://ixo.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -6127,6 +6142,9 @@
           },
           {
             "address": "https://impacthub_mainnet_api.chain.whenmoonwhenlambo.money"
+          },
+          {
+            "address": "https://ixo.api.m.anode.team"
           }
         ]
       },
@@ -6189,10 +6207,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.bitcanna.io"
+            "address": "https://rpc.bitcanna.network/"
           },
           {
-            "address": "https://rpc.bitcanna.network/"
+            "address": "https://rpc.bitcanna.io"
           },
           {
             "address": "https://bitcanna.rpc.m.anode.team/"
@@ -6206,10 +6224,10 @@
         ],
         "rest": [
           {
-            "address": "https://lcd.bitcanna.io"
+            "address": "https://api.bitcanna.network"
           },
           {
-            "address": "https://api.bitcanna.network"
+            "address": "https://lcd.bitcanna.io"
           },
           {
             "address": "https://bitcanna.api.m.anode.team"
@@ -6405,6 +6423,9 @@
           },
           {
             "address": "https://bitsong-rpc.tothemars.network:443"
+          },
+          {
+            "address": "https://bitsong.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -6440,6 +6461,9 @@
           },
           {
             "address": "https://bitsong-api.tothemars.network:443"
+          },
+          {
+            "address": "https://bitsong.api.m.anode.team"
           }
         ]
       },
@@ -6983,6 +7007,9 @@
           },
           {
             "address": "https://cheqd-mainnet-rpc.crouton.digital"
+          },
+          {
+            "address": "https://cheqd.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -7024,6 +7051,9 @@
           },
           {
             "address": "https://cheqd-mainnet-api.crouton.digital"
+          },
+          {
+            "address": "https://cheqd.api.m.anode.team"
           }
         ]
       },
@@ -7734,10 +7764,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://desmos-rpc.staketab.org:443"
+            "address": "https://rpc.mainnet.desmos.network"
           },
           {
-            "address": "https://rpc.mainnet.desmos.network"
+            "address": "https://desmos-rpc.staketab.org:443"
           },
           {
             "address": "https://rpc.desmos.bronbro.io:443"
@@ -8104,13 +8134,13 @@
       "apis": {
         "rpc": [
           {
+            "address": "https://band.ibs.team:443/rpc"
+          },
+          {
             "address": "https://band-rpc.ibs.team"
           },
           {
             "address": "http://rpc.laozi1.bandchain.org:80"
-          },
-          {
-            "address": "https://band.ibs.team:443/rpc"
           },
           {
             "address": "https://bandchain-mainnet-rpc.autostake.com:443"
@@ -8145,10 +8175,10 @@
         ],
         "rest": [
           {
-            "address": "https://band-api.ibs.team"
+            "address": "https://laozi1.bandchain.org/api"
           },
           {
-            "address": "https://laozi1.bandchain.org/api"
+            "address": "https://band-api.ibs.team"
           },
           {
             "address": "https://band.ibs.team:443/api"
@@ -8687,10 +8717,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.decentr.chaintools.tech/"
+            "address": "https://poseidon.mainnet.decentr.xyz"
           },
           {
-            "address": "https://poseidon.mainnet.decentr.xyz"
+            "address": "https://rpc.decentr.chaintools.tech/"
           },
           {
             "address": "https://decentr.rpc.m.stavr.tech:443"
@@ -8707,13 +8737,13 @@
         ],
         "rest": [
           {
-            "address": "https://api.decentr.chaintools.tech/"
-          },
-          {
             "address": "https://rest.mainnet.decentr.xyz"
           },
           {
             "address": "https://decentr.api.m.stavr.tech"
+          },
+          {
+            "address": "https://api.decentr.chaintools.tech/"
           },
           {
             "address": "https://decentr-api.polkachu.com"
@@ -8779,10 +8809,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.shentu.org:443"
+            "address": "https://shenturpc.noopsbycertik.com/"
           },
           {
-            "address": "https://shenturpc.noopsbycertik.com/"
+            "address": "https://rpc.shentu.org:443"
           },
           {
             "address": "https://shentu.rpc.m.stavr.tech:443"
@@ -8819,14 +8849,17 @@
           },
           {
             "address": "https://shentu-rpc.polkachu.com:443"
+          },
+          {
+            "address": "https://shentu.rpc.m.anode.team"
           }
         ],
         "rest": [
           {
-            "address": "https://rest.shentu.org/"
+            "address": "https://rest.noopsbycertik.com"
           },
           {
-            "address": "https://rest.noopsbycertik.com"
+            "address": "https://rest.shentu.org/"
           },
           {
             "address": "https://shentu-api.polkachu.com"
@@ -8863,6 +8896,9 @@
           },
           {
             "address": "https://shentu.api.pocket.network"
+          },
+          {
+            "address": "https://shentu.api.m.anode.team"
           }
         ]
       },
@@ -9794,13 +9830,13 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.lavenderfive.com:443/injective"
-          },
-          {
             "address": "https://injective-rpc.polkachu.com"
           },
           {
             "address": "https://injective-rpc.highstakes.ch"
+          },
+          {
+            "address": "https://rpc.lavenderfive.com:443/injective"
           },
           {
             "address": "https://injective-rpc.publicnode.com:443"
@@ -10020,6 +10056,9 @@
           },
           {
             "address": "https://fetchhub-rpc.kleomedes.network"
+          },
+          {
+            "address": "https://fetch.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -10070,6 +10109,9 @@
           },
           {
             "address": "https://fetchhub-api.kleomedes.network"
+          },
+          {
+            "address": "https://fetch.api.m.anode.team"
           }
         ]
       },
@@ -10128,6 +10170,9 @@
       "apis": {
         "rpc": [
           {
+            "address": "https://mantle-rpc.dungeon.games"
+          },
+          {
             "address": "https://rpc.assetmantle.one/"
           },
           {
@@ -10140,13 +10185,13 @@
             "address": "https://assetmantle-rpc.publicnode.com:443"
           },
           {
-            "address": "https://mantle-rpc.dungeon.games"
-          },
-          {
             "address": "https://assetmantle-rpc.polkachu.com:443"
           }
         ],
         "rest": [
+          {
+            "address": "https://mantle-lcd.dungeon.games"
+          },
           {
             "address": "https://rest.assetmantle.one/"
           },
@@ -10161,9 +10206,6 @@
           },
           {
             "address": "https://assetmantle-rest.publicnode.com"
-          },
-          {
-            "address": "https://mantle-lcd.dungeon.games"
           }
         ]
       },
@@ -10260,6 +10302,9 @@
           },
           {
             "address": "https://provenance-rpc.kleomedes.network"
+          },
+          {
+            "address": "https://provenance.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -10286,6 +10331,9 @@
           },
           {
             "address": "https://provenance-api.kleomedes.network"
+          },
+          {
+            "address": "https://provenance.api.m.anode.team"
           }
         ]
       },
@@ -11241,10 +11289,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc-kava.keplr.app"
+            "address": "https://rpc.data.kava.io"
           },
           {
-            "address": "https://rpc.data.kava.io"
+            "address": "https://rpc-kava.keplr.app"
           },
           {
             "address": "https://kava-mainnet-rpc.autostake.com:443"
@@ -11267,10 +11315,10 @@
         ],
         "rest": [
           {
-            "address": "https://lcd-kava.keplr.app"
+            "address": "https://api.data.kava.io/"
           },
           {
-            "address": "https://api.data.kava.io/"
+            "address": "https://lcd-kava.keplr.app"
           },
           {
             "address": "https://kava-api.polkachu.com"
@@ -11365,6 +11413,9 @@
           },
           {
             "address": "https://rpc.vicky.gl1infra.online"
+          },
+          {
+            "address": "https://genesisl1.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -11385,6 +11436,9 @@
           },
           {
             "address": "https://api.vicky.gl1infra.online"
+          },
+          {
+            "address": "https://genesisl1.api.m.anode.team"
           }
         ]
       },
@@ -12936,6 +12990,9 @@
           },
           {
             "address": "https://oraichain-rpc.kynraze.com"
+          },
+          {
+            "address": "https://oraichain.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -12974,6 +13031,9 @@
           },
           {
             "address": "https://oraichain-api.kynraze.com"
+          },
+          {
+            "address": "https://oraichain.api.m.anode.team"
           }
         ]
       },
@@ -13158,10 +13218,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://main.rpc.agoric.net:443"
+            "address": "https://agoric.rpc.kjnodes.com"
           },
           {
-            "address": "https://agoric.rpc.kjnodes.com"
+            "address": "https://main.rpc.agoric.net:443"
           },
           {
             "address": "https://agoric-mainnet-rpc.autostake.com:443"
@@ -14029,10 +14089,10 @@
         ],
         "rest": [
           {
-            "address": "https://rest.unification.io"
+            "address": "https://rest.unification.chainmasters.ninja"
           },
           {
-            "address": "https://rest.unification.chainmasters.ninja"
+            "address": "https://rest.unification.io"
           },
           {
             "address": "https://rest.unification.chainmasters.ninja/"
@@ -14102,6 +14162,9 @@
       "apis": {
         "rpc": [
           {
+            "address": "https://rpc.jackal.nodestake.org"
+          },
+          {
             "address": "https://rpc.jackalprotocol.com"
           },
           {
@@ -14112,9 +14175,6 @@
           },
           {
             "address": "https://jackal.rpc.bccnodes.com"
-          },
-          {
-            "address": "https://rpc.jackal.nodestake.org"
           },
           {
             "address": "https://rpc-jackal.nodeist.net"
@@ -14154,9 +14214,15 @@
           },
           {
             "address": "https://jackal-rpc.polkachu.com:443"
+          },
+          {
+            "address": "https://jackal.rpc.m.anode.team"
           }
         ],
         "rest": [
+          {
+            "address": "https://jackal.api.pocket.network"
+          },
           {
             "address": "https://api.jackalprotocol.com"
           },
@@ -14206,7 +14272,7 @@
             "address": "https://jackal-api.noders.services"
           },
           {
-            "address": "https://jackal.api.pocket.network"
+            "address": "https://jackal.api.m.anode.team"
           }
         ]
       },
@@ -14303,16 +14369,19 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc-1.getbze.com"
+            "address": "https://rpc-2.getbze.com"
           },
           {
             "address": "https://rpc.getbze.com"
           },
           {
-            "address": "https://rpc-2.getbze.com"
+            "address": "https://rpc-1.getbze.com"
           },
           {
             "address": "https://beezee_mainnet_rpc.chain.whenmoonwhenlambo.money"
+          },
+          {
+            "address": "https://beezee.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -14327,6 +14396,9 @@
           },
           {
             "address": "https://beezee_mainnet_api.chain.whenmoonwhenlambo.money"
+          },
+          {
+            "address": "https://beezee.api.m.anode.team"
           }
         ]
       },
@@ -15500,6 +15572,9 @@
           },
           {
             "address": "http://arkh.rpc.wellnode.net:26657/"
+          },
+          {
+            "address": "https://arkh.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -15508,6 +15583,9 @@
           },
           {
             "address": "https://arkhadian-mainnet-api.bonynode.online/"
+          },
+          {
+            "address": "https://arkh.api.m.anode.team"
           }
         ]
       },
@@ -15618,10 +15696,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.lavenderfive.com:443/noble"
+            "address": "https://noble-rpc.polkachu.com"
           },
           {
-            "address": "https://noble-rpc.polkachu.com"
+            "address": "https://rpc.lavenderfive.com:443/noble"
           },
           {
             "address": "https://noble-rpc.owallet.io"
@@ -16582,9 +16660,6 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.gitopia.roomit.xyz"
-          },
-          {
             "address": "https://rpc-gitopia.keplr.app"
           },
           {
@@ -16628,6 +16703,9 @@
           },
           {
             "address": "https://mainnet-gitopia-rpc.konsortech.xyz"
+          },
+          {
+            "address": "https://rpc.gitopia.roomit.xyz"
           },
           {
             "address": "https://gitopia-rpc.moonbridge.org"
@@ -16920,10 +16998,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.nolus.network"
+            "address": "https://pirin-cl.nolus.network:26657"
           },
           {
-            "address": "https://pirin-cl.nolus.network:26657"
+            "address": "https://rpc.nolus.network"
           },
           {
             "address": "https://nolus.rpc.liveraven.net"
@@ -16937,10 +17015,10 @@
         ],
         "rest": [
           {
-            "address": "https://lcd.nolus.network"
+            "address": "https://pirin-cl.nolus.network:1317"
           },
           {
-            "address": "https://pirin-cl.nolus.network:1317"
+            "address": "https://lcd.nolus.network"
           },
           {
             "address": "https://nolus.api.liveraven.net"
@@ -17820,6 +17898,9 @@
       "apis": {
         "rpc": [
           {
+            "address": "https://realio-rpc.kynraze.com"
+          },
+          {
             "address": "https://realio-rpc.genznodes.dev"
           },
           {
@@ -17853,10 +17934,13 @@
             "address": "https://realio-rpc.moonbridge.org"
           },
           {
-            "address": "https://realio-rpc.kynraze.com"
+            "address": "https://realio.rpc.m.anode.team"
           }
         ],
         "rest": [
+          {
+            "address": "https://realio-api.kynraze.com"
+          },
           {
             "address": "https://realio-api.genznodes.dev"
           },
@@ -17891,7 +17975,7 @@
             "address": "https://realio-api.moonbridge.org"
           },
           {
-            "address": "https://realio-api.kynraze.com"
+            "address": "https://realio.api.m.anode.team"
           }
         ]
       },
@@ -18394,6 +18478,9 @@
       "apis": {
         "rpc": [
           {
+            "address": "https://rpc-empowerchain.mzonder.com:443"
+          },
+          {
             "address": "https://empower-rpc.polkachu.com"
           },
           {
@@ -18404,9 +18491,6 @@
           },
           {
             "address": "http://empw.rpc.m.stavr.tech:22057"
-          },
-          {
-            "address": "https://rpc-empowerchain.mzonder.com:443"
           },
           {
             "address": "https://empower-rpc.w3coins.io"
@@ -18731,10 +18815,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.sei-apis.com"
+            "address": "https://sei-rpc.polkachu.com"
           },
           {
-            "address": "https://sei-rpc.polkachu.com"
+            "address": "https://rpc.sei-apis.com"
           },
           {
             "address": "https://rpc.lavenderfive.com:443/sei"
@@ -18847,10 +18931,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc-passage.ecostake.com"
+            "address": "https://rpc.passage.io:443"
           },
           {
-            "address": "https://rpc.passage.io:443"
+            "address": "https://rpc-passage.ecostake.com"
           },
           {
             "address": "https://rpc.passage.vitwit.com"
@@ -19652,9 +19736,6 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://coreum-rpc.publicnode.com:443"
-          },
-          {
             "address": "https://full-node.mainnet-1.coreum.dev:26657"
           },
           {
@@ -19671,6 +19752,9 @@
           },
           {
             "address": "https://coreum.rpc.silknodes.io"
+          },
+          {
+            "address": "https://coreum-rpc.publicnode.com:443"
           },
           {
             "address": "https://rpc.m.core.solonation.io"
@@ -19797,7 +19881,7 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://celestia-rpc.publicnode.com:443"
+            "address": "https://celestia.rpc.stakin-nodes.com"
           },
           {
             "address": "https://rpc.lunaroasis.net"
@@ -19818,7 +19902,7 @@
             "address": "https://celestia.rpc.interchain.validao.xyz"
           },
           {
-            "address": "https://celestia.rpc.stakin-nodes.com"
+            "address": "https://celestia-rpc.publicnode.com:443"
           },
           {
             "address": "https://celestia.rpc.kjnodes.com"
@@ -20038,10 +20122,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://dydx-rpc.kingnodes.com:443"
+            "address": "https://dydx-rpc.polkachu.com/"
           },
           {
-            "address": "https://dydx-rpc.polkachu.com/"
+            "address": "https://dydx-rpc.kingnodes.com:443"
           },
           {
             "address": "https://rpc.lavenderfive.com:443/dydx"
@@ -20825,6 +20909,9 @@
           },
           {
             "address": "https://haqq-rpc.polkachu.com:443"
+          },
+          {
+            "address": "https://haqq.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -20866,6 +20953,9 @@
           },
           {
             "address": "https://haqq-api.polkachu.com"
+          },
+          {
+            "address": "https://haqq.api.m.anode.team"
           }
         ]
       },
@@ -21361,10 +21451,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.humans.nodestake.org"
+            "address": "https://rpc.humans.nodestake.top"
           },
           {
-            "address": "https://rpc.humans.nodestake.top"
+            "address": "https://rpc.humans.nodestake.org"
           },
           {
             "address": "https://humans.rpc.kjnodes.com"
@@ -21408,9 +21498,6 @@
         ],
         "rest": [
           {
-            "address": "https://rest.humans.posthuman.digital"
-          },
-          {
             "address": "https://api.humans.nodestake.top"
           },
           {
@@ -21439,6 +21526,9 @@
           },
           {
             "address": "https://api.humans-mainnet.stake-take.com/"
+          },
+          {
+            "address": "https://rest.humans.posthuman.digital"
           },
           {
             "address": "https://humans-api.noders.services"
@@ -22556,6 +22646,9 @@
       "apis": {
         "rpc": [
           {
+            "address": "https://rpc.shidoscan.net"
+          },
+          {
             "address": "https://tendermint.shidoscan.com/"
           },
           {
@@ -22563,9 +22656,6 @@
           },
           {
             "address": "https://rpc.kenseishido.com"
-          },
-          {
-            "address": "https://rpc.shidoscan.net"
           },
           {
             "address": "https://shidochain_mainnet_rpc.chain.whenmoonwhenlambo.money"
@@ -22591,6 +22681,9 @@
         ],
         "rest": [
           {
+            "address": "https://api.shidoscan.net"
+          },
+          {
             "address": "https://swagger.shidoscan.com/"
           },
           {
@@ -22598,9 +22691,6 @@
           },
           {
             "address": "https://api.kenseishido.com"
-          },
-          {
-            "address": "https://api.shidoscan.net"
           },
           {
             "address": "https://shidochain_mainnet_api.chain.whenmoonwhenlambo.money"
@@ -22688,10 +22778,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.cifer.ai"
+            "address": "https://cif_node.cifer.ai"
           },
           {
-            "address": "https://cif_node.cifer.ai"
+            "address": "https://rpc.cifer.ai"
           },
           {
             "address": "http://119.59.126.109:26657"
@@ -22768,9 +22858,6 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.lavenderfive.com:443/seda"
-          },
-          {
             "address": "https://rpc.mainnet.seda.xyz"
           },
           {
@@ -22778,6 +22865,9 @@
           },
           {
             "address": "https://seda.rpc.kjnodes.com"
+          },
+          {
+            "address": "https://rpc.lavenderfive.com:443/seda"
           },
           {
             "address": "https://rpc.seda.bronbro.io:443"
@@ -23009,10 +23099,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://lcd-mainnet.firmachain.dev:26657"
+            "address": "https://rpc-explorer-mainnet.firmachain.dev"
           },
           {
-            "address": "https://rpc-explorer-mainnet.firmachain.dev"
+            "address": "https://lcd-mainnet.firmachain.dev:26657"
           },
           {
             "address": "https://firma.rpc.m.stavr.tech:443"
@@ -23034,14 +23124,17 @@
           },
           {
             "address": "https://firmachain-rpc.polkachu.com:443"
+          },
+          {
+            "address": "https://firmachain.rpc.m.anode.team"
           }
         ],
         "rest": [
           {
-            "address": "https://lcd-mainnet.firmachain.dev:1317"
+            "address": "https://lcd-explorer-mainnet.firmachain.dev"
           },
           {
-            "address": "https://lcd-explorer-mainnet.firmachain.dev"
+            "address": "https://lcd-mainnet.firmachain.dev:1317"
           },
           {
             "address": "https://firma.api.m.stavr.tech"
@@ -23063,6 +23156,9 @@
           },
           {
             "address": "https://firmachain-api.polkachu.com"
+          },
+          {
+            "address": "https://firmachain.api.m.anode.team"
           }
         ]
       },
@@ -23125,10 +23221,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://lava-rpc.w3coins.io"
+            "address": "https://lava.tendermintrpc.lava.build"
           },
           {
-            "address": "https://lava.tendermintrpc.lava.build"
+            "address": "https://lava-rpc.w3coins.io"
           },
           {
             "address": "https://lava-rpc.w3coins.io:443"
@@ -23192,14 +23288,17 @@
           },
           {
             "address": "https://lava-mainnet-rpc.crouton.digital"
+          },
+          {
+            "address": "https://lava.rpc.m.anode.team"
           }
         ],
         "rest": [
           {
-            "address": "https://lava-api.w3coins.io"
+            "address": "https://lava.rest.lava.build"
           },
           {
-            "address": "https://lava.rest.lava.build"
+            "address": "https://lava-api.w3coins.io"
           },
           {
             "address": "https://lava-api.finteh.org:443"
@@ -23260,6 +23359,9 @@
           },
           {
             "address": "https://lava-mainnet-api.crouton.digital"
+          },
+          {
+            "address": "https://lava.api.m.anode.team"
           }
         ]
       },
@@ -25924,10 +26026,10 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.dungeongames.io"
+            "address": "https://dungeon-wallet.rpc.quasarstaking.ai"
           },
           {
-            "address": "https://dungeon-wallet.rpc.quasarstaking.ai"
+            "address": "https://rpc.dungeongames.io"
           },
           {
             "address": "https://rpc.dungeon.chaintools.tech"
@@ -25935,10 +26037,10 @@
         ],
         "rest": [
           {
-            "address": "https://api.dungeongames.io"
+            "address": "https://dungeon-wallet.api.quasarstaking.ai"
           },
           {
-            "address": "https://dungeon-wallet.api.quasarstaking.ai"
+            "address": "https://api.dungeongames.io"
           },
           {
             "address": "https://api.dungeon.chaintools.tech"
@@ -27065,13 +27167,13 @@
         ],
         "rest": [
           {
+            "address": "https://babylon-rest.publicnode.com"
+          },
+          {
             "address": "https://babylon-api.polkachu.com"
           },
           {
             "address": "https://babylon.nodes.guru/api"
-          },
-          {
-            "address": "https://babylon-rest.publicnode.com"
           },
           {
             "address": "https://babylon-mainnet-lcd.autostake.com:443"
@@ -27452,6 +27554,9 @@
           },
           {
             "address": "https://arkeo-rpc.polkachu.com:443"
+          },
+          {
+            "address": "https://arkeo.rpc.m.anode.team"
           }
         ],
         "rest": [
@@ -27475,6 +27580,9 @@
           },
           {
             "address": "https://arkeo-api.polkachu.com"
+          },
+          {
+            "address": "https://arkeo.api.m.anode.team"
           }
         ]
       },
@@ -28250,6 +28358,9 @@
       "apis": {
         "rpc": [
           {
+            "address": "https://sunrise-rpc.krews.xyz"
+          },
+          {
             "address": "https://a.consensus.sunrise-1.sunriselayer.io"
           },
           {
@@ -28269,9 +28380,6 @@
           },
           {
             "address": "https://rpc.sunrise.nodestake.org"
-          },
-          {
-            "address": "https://sunrise-rpc.krews.xyz"
           },
           {
             "address": "https://sunrise-rpc-2.krews.xyz"
@@ -28948,13 +29056,13 @@
       "apis": {
         "rpc": [
           {
-            "address": "https://rpc.gnodipowered.com"
-          },
-          {
             "address": "https://rpc.gnodi.zone"
           },
           {
             "address": "https://rpc.gnodi.zone:443"
+          },
+          {
+            "address": "https://rpc.gnodipowered.com"
           },
           {
             "address": "https://rpc-gnodi.vinjan-inc.com"
@@ -28962,13 +29070,13 @@
         ],
         "rest": [
           {
-            "address": "https://api.gnodipowered.com"
-          },
-          {
             "address": "https://api.gnodi.zone"
           },
           {
             "address": "https://api.gnodi.zone:443"
+          },
+          {
+            "address": "https://api.gnodipowered.com"
           },
           {
             "address": "https://api-gnodi.vinjan-inc.com"
